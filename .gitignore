@@ -11,6 +11,22 @@ CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
 
+# Project build directories
+/build/
+/cmake-build-*/
+/Timber/build/
+
+# Compiled game binaries
+/Timber/Timber
+/Timber/Timber-Enhanced
+
+# Local editor and user-specific files
+/CMakeLists.txt.user
+/.vscode/*.code-workspace
+/.vscode/launch.json
+/.vscode/settings.json
+/.vscode/tasks.json.user
+
 # CLion
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
 #  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
